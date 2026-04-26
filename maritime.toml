@@ -1,0 +1,17 @@
+[agent]
+name = "agente-crm-reengagement"
+framework = "custom"
+tier = "smart"
+
+[build]
+dockerfile = "Dockerfile"
+
+[runtime]
+port = 3000
+start_command = "node server.js"
+
+[triggers]
+webhook = true
+
+[env]
+NODE_ENV = "production"

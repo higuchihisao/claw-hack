@@ -1,0 +1,11 @@
+id,nombre,empresa,email,ultimo_producto,categoria,monto_ultimo_pedido,fecha_ultima_compra,frecuencia_compras,dias_sin_comprar
+1,Carlos Mendoza,InnoTech Perú SAC,carlos.mendoza@innotech.pe,Campaña Google Ads Premium,Marketing Digital,1200,2025-08-19,mensual,280
+2,Ana Quispe,Grupo Pacífico SAC,ana.quispe@grupopacífico.com.pe,Sistema ERP Básico,Software,3500,2025-09-03,trimestral,265
+3,Roberto Vargas,Lima Digital Media,roberto.vargas@limadigital.pe,Posicionamiento SEO Local,SEO,750,2025-10-07,bimestral,200
+4,Sofía Torres,Andina Brands EIRL,sofia.torres@andinabrands.pe,Identidad Corporativa Completa,Branding,1200,2025-11-06,semestral,180
+5,Miguel Huanca,Textiles Kusi SAC,miguel.huanca@textileskusi.com,Campaña Email Newsletter,Email Marketing,350,2025-11-16,mensual,165
+6,Patricia Flores,Construimos Perú SAC,patricia.flores@construimosperu.pe,Gestión de Redes Sociales,Marketing Digital,480,2025-12-27,mensual,120
+7,Jorge Salinas,AgroExport Norte SAC,jorge.salinas@agroexportnorte.pe,Auditoría SEO Técnica,SEO,290,2026-01-21,trimestral,95
+8,Lucía Ramírez,Fashion Lima SAC,lucia.ramirez@fashionlima.pe,Automatización Email Marketing,Email Marketing,680,2026-02-25,mensual,60
+9,Diego Cárdenas,Tech Solutions PE,diego.cardenas@techsolutions.pe,Software CRM Personalizado,Software,2400,2026-03-17,mensual,40
+10,Valeria Espinoza,Gastrobar Miraflores,valeria.espinoza@gastromiraf.pe,Rediseño de Marca y Logo,Branding,890,2026-04-06,trimestral,20

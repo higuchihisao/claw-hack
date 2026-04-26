@@ -1,0 +1,16 @@
+{
+  "name": "agente-crm-reengagement",
+  "version": "1.0.0",
+  "description": "Agente CRM de re-engagement con IA para clientes inactivos",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node agente_reengagement.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "csv-parse": "^5.6.0",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2"
+  }
+}
